@@ -22,3 +22,4 @@ public class FinalReplaceTest
         System.out.println(book2=="javacoding:100.0");
     }
 ```
+其中a,b,str,book这四个变量的值，他们都是“宏变量”。book和book2没有太大区别，但是book2显示的调用了string方法，所以book2不可以被当做宏变量，因此第一个输出TRUE，第二个输出了FALSE。  
